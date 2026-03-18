@@ -1,0 +1,60 @@
+title: Voltcursussen
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          -
+            handle: content
+            field:
+              type: replicator
+              display: Content
+              sets:
+                new_set_group:
+                  display: 'New Set Group'
+                  sets:
+                    new_set:
+                      display: 'New Set'
+                      fields:
+                        -
+                          handle: text_field
+                          field:
+                            type: text
+                            display: 'Text Field'
+                        -
+                          handle: date_field
+                          field:
+                            type: date
+                            display: 'Date Field'
+                        -
+                          handle: content
+                          field:
+                            type: textarea
+                            display: content
+                    new_set9:
+                      display: 'New Set9'
+                      fields:
+                        -
+                          handle: gjckg
+                          field:
+                            type: text
+                            display: gjckg
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'

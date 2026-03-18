@@ -1,0 +1,12 @@
+name: Pieterjan
+super: true
+id: 7cd09092-e045-4c1f-aea4-571377c59c91
+password_hash: $2y$12$NQ2h42FVuLqSMzwpkJtck.IIHdQfZXn6DCXz4ObyikW4/LUTGV0Gy
+preferences:
+  collections:
+    voltcursussen:
+      view: list
+    news:
+      view: list
+    pages:
+      view: tree
